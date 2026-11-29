@@ -68,6 +68,14 @@ export const metadata: Metadata = {
     locale: "vi_VN",
     alternateLocale: ["en_US"],
     type: "website",
+    images: [
+      {
+        url: "/assets/og-home-banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "CRAVE - Khám Phá Món Ăn & Địa Điểm Ăn Uống",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -75,6 +83,7 @@ export const metadata: Metadata = {
     description:
       "Khám phá món ngon và quán ăn quanh bạn tại Sài Gòn với CRAVE. Vòng xoay chọn món, lướt thẻ ẩm thực trực quan.",
     creator: "@craveapp",
+    images: ["/assets/og-home-banner.jpg"],
   },
   robots: {
     index: true,

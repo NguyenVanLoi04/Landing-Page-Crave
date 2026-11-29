@@ -206,7 +206,7 @@ export default function BentoGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="@container lg:col-span-5 bg-white rounded-[32px] p-8 shadow-[0px_8px_24px_-4px_rgba(23,43,69,0.06),0px_2px_6px_-1px_rgba(0,94,184,0.04)] border border-crave-body/5 flex flex-col justify-between"
+            className="lg:col-span-5 bg-white rounded-[32px] p-8 shadow-[0px_8px_24px_-4px_rgba(23,43,69,0.06),0px_2px_6px_-1px_rgba(0,94,184,0.04)] border border-crave-body/5 flex flex-col justify-between"
           >
             <div>
               <div className="size-10 rounded-full bg-crave-border-soft flex items-center justify-center mb-4">
@@ -292,7 +292,7 @@ export default function BentoGrid() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="@container lg:col-span-7 bg-white rounded-[32px] p-8 shadow-[0px_8px_24px_-4px_rgba(23,43,69,0.06),0px_2px_6px_-1px_rgba(0,94,184,0.04)] border border-crave-body/5 flex flex-col justify-between"
+            className="lg:col-span-7 bg-white rounded-[32px] p-8 shadow-[0px_8px_24px_-4px_rgba(23,43,69,0.06),0px_2px_6px_-1px_rgba(0,94,184,0.04)] border border-crave-body/5 flex flex-col justify-between"
           >
             <div>
               <div className="size-10 rounded-full bg-crave-border flex items-center justify-center mb-4">
@@ -315,7 +315,7 @@ export default function BentoGrid() {
             </div>
 
             {/* Visual 2-card editorial showcase with user-selected Gà Rán & Jollibee images */}
-            <div className="mt-6 grid grid-cols-1 @sm:grid-cols-2 gap-4">
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Card 1: Gà Rán */}
               <div className="group bg-crave-soft/75 hover:bg-white border border-crave-border/60 rounded-[24px] overflow-hidden transition-all duration-200 cursor-pointer shadow-[0_2px_10px_rgba(23,43,69,0.03)] hover:shadow-[0_12px_24px_-6px_rgba(0,94,184,0.16)] hover:-translate-y-1 flex flex-col">
                 <div className="relative h-48 w-full overflow-hidden">

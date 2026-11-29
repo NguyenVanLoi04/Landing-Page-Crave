@@ -20,6 +20,17 @@ export const metadata: Metadata = {
     description:
       "Giới thiệu ứng dụng CRAVE - Nền tảng khám phá ẩm thực khởi nguồn từ Quận 1, kết nối người sành ăn với các món ngon đích thực.",
     url: "/about",
+    siteName: "CRAVE",
+    locale: "vi_VN",
+    type: "website",
+    images: [
+      {
+        url: "/assets/about/about_hero_banner.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Về Chúng Tôi | CRAVE - Câu Chuyện Ẩm Thực Sài Gòn",
+      },
+    ],
   },
 };
 
