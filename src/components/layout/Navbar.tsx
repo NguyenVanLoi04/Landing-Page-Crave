@@ -67,12 +67,6 @@ export default function Navbar() {
             How It Works
           </Link>
           <Link
-            href="/#food-radar"
-            className="px-3.5 py-1.5 text-crave-muted font-medium hover:text-crave-navy transition-colors"
-          >
-            Food Radar
-          </Link>
-          <Link
             href="/#download"
             className="px-3.5 py-1.5 text-crave-muted font-medium hover:text-crave-navy transition-colors"
           >
